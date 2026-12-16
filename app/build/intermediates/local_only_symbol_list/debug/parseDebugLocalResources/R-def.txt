@@ -1,0 +1,14 @@
+R_DEF: Internal format may change without notice
+local
+string app_name
+string login_button
+string login_criteria
+string login_email
+string login_error_email
+string login_error_password
+string login_hide
+string login_password
+string login_show
+string login_signup
+string login_tagline
+style Theme.Spotter

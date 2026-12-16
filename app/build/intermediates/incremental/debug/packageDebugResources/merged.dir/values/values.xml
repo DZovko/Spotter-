@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Spotter</string>
+    <string name="login_button">Prijavi se</string>
+    <string name="login_criteria">Čistoća · Oprema · Gužva · Cijene · Atmosfera</string>
+    <string name="login_email">E-mail</string>
+    <string name="login_error_email">Unesi ispravnu e-mail adresu</string>
+    <string name="login_error_password">Lozinka mora imati najmanje 6 znakova</string>
+    <string name="login_hide">Sakrij</string>
+    <string name="login_password">Lozinka</string>
+    <string name="login_show">Pokaži</string>
+    <string name="login_signup">Nemaš račun? Registriraj se</string>
+    <string name="login_tagline">Teretane ocjenjuju oni koji u njima stvarno treniraju.</string>
+    <style name="Theme.Spotter" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
